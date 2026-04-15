@@ -30,7 +30,7 @@ public class zmeikaMono {
 
         Random random = new Random();
 
-        System.out.println("             Правила игры:");
+        System.out.println(ANSI_RED + "\n             Правила игры:" + ANSI_RESET);
         System.out.println("a + Enter - влево  d + Enter - вправо");
         System.out.println("w + Enter - вверх  s + Enter - вниз");
         System.out.println("\nЖми ENTER!!!");
