@@ -30,6 +30,14 @@ public class zmeikaMono {
 
         Random random = new Random();
 
+        System.out.println("             Правила игры:");
+        System.out.println("a + Enter - влево  d + Enter - вправо");
+        System.out.println("w + Enter - вверх  s + Enter - вниз");
+        System.out.println("\nЖми ENTER!!!");
+
+        Scanner privet = new Scanner(System.in);
+        privet.nextLine();
+
         int appleX = 0;
         int appleY = 0;
 
@@ -41,7 +49,7 @@ public class zmeikaMono {
         }
         char postdvij = 'd';
 
-        Scanner dvij = new Scanner(System.in);
+        Scanner dvij = privet;
 
 //        for (int i = 0; i < upDown - 1; i++) {
 //            for (int j = 0; j < leftRight - 1; j++) {
